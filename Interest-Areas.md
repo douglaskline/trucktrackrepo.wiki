@@ -8,4 +8,4 @@
 | Lindsay |                |        |  X       | X  |      | X       | X    | X    |       |            |
 | Nischal |                |        |  X       |    |  X   | X       |      | X    |       |            |
 | JD      | X              |        |          |    |  X   | X       | X    |      |       |            |
-| Hallie  | X              | X      |          |    |      | X       | X    | X    |       | X          |
+| Hallie  | X              | X      |          |    |      | X       | X    |      |       | X          |
