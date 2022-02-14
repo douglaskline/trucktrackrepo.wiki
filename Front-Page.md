@@ -9,3 +9,7 @@ Three main options
 1. find - click to find a particular food truck
 1. report - click to report seeing a food truck at a location
 
+Entity Model
+------------
+
+![ntities](media/TruckTrackDataModel.png)
