@@ -1,6 +1,28 @@
 # Use Case: User Reports a Truck
 
-## Happy Path
+## Happy path #1 - for first release
+1. User is is walking around, driving around, whatever. They see a food truck.
+2. User opens the web page for TruckTrack.
+1. User is walking around, driving around, whatever. They see a food truck.
+1. User opens the web page for TruckTrack.
+1. User chooses not to log in - they remain anonymous.
+1. From main page, clicks on "Report".
+1. User is prompted to grant location capability to the web page.
+1. User grants location permission.
+1. Latitude and Longitude of their current location is captured by webapp
+1. User is offered a list of food trucks known to be in this geographic region.
+1. The sited food truck is in the list.
+1. User selects one.
+1. User is offered a list of "end times", when the truck will be leaving. List includes unknown (default). 
+1. User selects one.
+1. User presented with review entries screen.
+1. User can "go back" or "submit".
+1. User selects  "submit".
+1. The information is persisted.
+1. User gets a thank you message.
+1. User returned to "nearby" page, which displays their submission.
+
+## Happy Path #2 - for second release
 1. User is walking around, driving around, whatever. They see a food truck.
 1. User opens the web page for TruckTrack.
 1. User chooses not to log in - they remain anonymous.
