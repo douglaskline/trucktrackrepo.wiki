@@ -22,3 +22,12 @@
 * truck
   * used for GET.../truck/457834 http requests
   * where 457834 is the truckId
+  * shows the 3 tabs, for navigation purposes
+  * must add a truck object to the @model
+  * the scaffolded Details.cshtml page would probably work
+
+# How to link to a lat/long google map
+
+https://maps.google.com/?q=<lat>,<lng>
+
+
