@@ -1,16 +1,16 @@
 # common layout
 
 Here are the common layout parts in _layout.cshtml
-* title bar 
+* title bar (single line, not scrollable)
   * with mobile menu looking icon on left
   * TruckTrack in the middle
   * user / account icon on right
-* the three tabs at the top
+* the three tabs at the top (single line, not scrollable)
   * nearby
   * report
   * find
   * sometimes, the content below the three tabs will not align with any tab. In this case, no tab should show as "selected"
-* footer below the content 
+* footer below the content (single line, visible when user scrolls to the bottom)
   * (c) 2022 MIS567 at UNCW
  
 # Required Views
@@ -40,6 +40,8 @@ Here are the common layout parts in _layout.cshtml
   * shows the 3 tabs, for navigation purposes
   * must add a truck object to the @model
   * the scaffolded Details.cshtml page would probably work
+* error
+  * used for any error
 
 # How to link to a lat/long google map
 
@@ -56,13 +58,13 @@ Any http request that does not contain a location will be sent to the getlocatio
 
 Here are all the requests that will be support for this milestone:
 * GET or POST without a location is routed to getlocation view
-* GET http://...com/ routed to 
-* GET http://...com/home routed to 
-* GET http://...com/nearby routed to 
-* GET http://...com/report routed to 
-* GET http://...com/find routed to 
-* GET http://...com/truck routed to 
-* POST http://...com/report routed to
+* GET http://...com/ routed to "nearby" view
+* GET http://...com/home routed to "nearby" view
+* GET http://...com/nearby routed to "nearby" view
+* GET http://...com/report routed to "report" view
+* GET http://...com/find routed to "find" view
+* GET http://...com/truck routed to "truck" view
+* POST http://...com/report routed to "nearby"
 
 
 
