@@ -13,6 +13,7 @@
 1. User is offered a list of food trucks known to be in this geographic region.
 1. The sited food truck is in the list.
 1. User selects one.
+1. the current time is used as the "begin time" for the report
 1. User is offered a list of "end times", when the truck will be leaving. List includes unknown (default). 
 1. User selects one.
 1. User presented with review entries screen.
