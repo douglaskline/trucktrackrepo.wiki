@@ -28,6 +28,6 @@
 
 # How to link to a lat/long google map
 
-https://maps.google.com/?q=<lat>,<lng>
+``` https://maps.google.com/?q=<lat>,<lng>
 
 
