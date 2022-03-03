@@ -28,6 +28,17 @@
 
 # How to link to a lat/long google map
 
-``` https://maps.google.com/?q=<lat>,<lng>
+```shell
+https://maps.google.com/?q=<lat>,<lng>
+```
+
+# Http requests
+
+This is not a single page application (SPA) that interacts with the server through asynchronous javascript and XML. This application will generate a GET or POST on almost every user action.
+
+On every user action, we *will obtain the current location and send it on the GET or POST request*.
+
+
+
 
 
