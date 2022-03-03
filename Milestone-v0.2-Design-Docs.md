@@ -37,8 +37,17 @@ https://maps.google.com/?q=<lat>,<lng>
 This is not a single page application (SPA) that interacts with the server through asynchronous javascript and XML. This application will generate a GET or POST on almost every user action.
 
 On every user action, we *will obtain the current location and send it on the GET or POST request*.
+Any http request that does not contain a location will be sent to the getlocation view.
 
-
+Here are all the requests that will be support for this milestone:
+* GET or POST without a location is routed to getlocation view
+* GET http://...com/ routed to 
+* GET http://...com/home routed to 
+* GET http://...com/nearby routed to 
+* GET http://...com/report routed to 
+* GET http://...com/find routed to 
+* GET http://...com/truck routed to 
+* POST http://...com/report routed to
 
 
 
