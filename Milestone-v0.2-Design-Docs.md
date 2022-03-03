@@ -1,3 +1,18 @@
+# common layout
+
+Here are the common layout parts in _layout.cshtml
+* title bar 
+  * with mobile menu looking icon on left
+  * TruckTrack in the middle
+  * user / account icon on right
+* the three tabs at the top
+  * nearby
+  * report
+  * find
+  * sometimes, the content below the three tabs will not align with any tab. In this case, no tab should show as "selected"
+* footer below the content 
+  * (c) 2022 MIS567 at UNCW
+ 
 # Required Views
 
 * getlocation 
