@@ -8,4 +8,9 @@
   * confirm times
   * confirm no longer there
 * food truck data entry by owners
+* user reviews of truck
+  * thumbs up/down or only thumbs up
+  * textbox for comments?
+  * stars?
+
  
