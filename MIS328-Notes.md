@@ -3,9 +3,9 @@
 * calendar option
 * personalized stuff - maybe better as cookies, rather than a profile
 * dark mode (aware)
-** maybe an on/off button for dark mode
+  * maybe an on/off button for dark mode
 * confirmation prompts
-** confirm times
-** confirm no longer there
+  * confirm times
+  * confirm no longer there
 * food truck data entry by owners
  
