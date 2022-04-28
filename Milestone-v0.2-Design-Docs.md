@@ -66,5 +66,41 @@ Here are all the requests that will be support for this milestone:
 * GET http://...com/truck routed to "truck" view
 * POST http://...com/report routed to "nearby"
 
+## April 27 decisions
+We did some work on the whiteboard and decided that for this milestone, a single controller with multiple actions would work. We can always change it later. Based on this, here are the _**happy path**_ http requests:
+
+* GET http://.....com/home 
+  * Controller: home 
+  * Action: getLocation
+  * View: GetLocation.csthml
+* GET http://.....com/home/42.787834346/66.4523428437/
+  * Controller: home 
+  * Action: nearby
+  * View: Nearby.csthml
+* GET http://.....com/truck/3/42.787834346/66.4523428437/
+  * Controller: home 
+  * Action: truck
+  * View: Truck.csthml
+* GET http://.....com/report/42.787834346/66.4523428437/
+  * Controller: home 
+  * Action: report
+  * View: Report.csthml
+* POST http://.....com/report/42.787834346/66.4523428437/
+  * Controller: home 
+  * Action: report
+  * View: Nearby.csthml
+* GET http://.....com/find/42.787834346/66.4523428437/
+  * Controller: home 
+  * Action: find
+  * View: Find.csthml
+* POST http://.....com/find/42.787834346/66.4523428437/
+  * Controller: home 
+  * Action: find
+  * View: Results.csthml
+
+
+
+
+
 
 
